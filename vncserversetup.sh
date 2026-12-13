@@ -1,0 +1,1 @@
+apt install -y xfce4 xfce4-goodies tigervnc-standalone-server tigervnc-common dbus-x11 && mkdir -p ~/.vnc && printf '#!/bin/sh\nunset SESSION_MANAGER\nunset DBUS_SESSION_BUS_ADDRESS\ndbus-launch --exit-with-session startxfce4\n' > ~/.vnc/xstartup && chmod +x ~/.vnc/xstartup && vncserver :1 -geometry 1280x720 -depth 24
